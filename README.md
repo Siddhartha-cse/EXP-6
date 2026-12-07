@@ -69,7 +69,8 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 ## OBSERVATION TABLE
 
 
-<img width="2048" height="540" alt="image" src="https://github.com/user-attachments/assets/5575fa88-ec42-45c4-9603-b7bdf6262780" />
+<img width="1600" height="718" alt="WhatsApp Image 2026-12-07 at 8 38 32 PM" src="https://github.com/user-attachments/assets/85f99684-6f07-4fd6-80ce-a6387a18c871" />
+
 ## FORMULA
 
 - **Sensitivity S = ΔVo / Δx (V/mm)**
@@ -78,7 +79,7 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 
 ## MODEL GRAPH
 
-<img width="837" height="1214" alt="image" src="https://github.com/user-attachments/assets/c64d10e1-8ac0-4c30-a138-ba9b5025c828" />
+<img width="1052" height="1600" alt="WhatsApp Image 2026-12-07 at 8 38 31 PM" src="https://github.com/user-attachments/assets/a3ff2b39-9e5c-48a1-b01b-767403cfa974" />
 
 ### Displacement vs output voltage (positive and negative directions)
 
